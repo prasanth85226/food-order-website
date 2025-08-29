@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+  <meta charset="UTF-8" />
+  <title>Food Ordering</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <meta charset="UTF-8">
+  <title>Scrolling Image Gallery</title>
+  <style>
+    body {
+  background-image: url("https://i.pinimg.com/736x/c2/e7/f5/c2e7f5a8975d9b2214f5af203d23f6f5.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  color: black;
+}
+
+
+
+    .scroll-container {
+      display: flex;
+      overflow-x: auto;
+  
+      padding: 10px;
+     
+      scroll-behavior: smooth;
+    }
+    .f-img{
+       box-shadow: 0px 0px 10px orangered;
+
+
+    }
+    .scroll-container {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+
+}
+
+.scroll-content {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scroll-left 25s linear infinite;
+}
+
+.f-img {
+  height: 100px;
+  margin: 0 10px;
+  border-radius: 50px;
+}
+
+/* Keyframes for infinite scrolling */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+    .scroll-container img {
+     
+      margin-right: 10px;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .scroll-container img:hover {
+      transform: scale(1.05);
+    }
+    img{
+        box-shadow: 0px 0px 20px black;
+    }
+    img:hover{
+        transform: scale(1.05);
+    }
+    .show-btn{
+       background-color: rgb(205, 57, 12);
+       color: black;
+    }
+  </style>
+
+<center>
+  <h2>🍽️ Featured Dishes</h2>
+  <div class="scroll-container">
+  <div class="scroll-content">
+    <img class="f-img" src="https://media.istockphoto.com/id/503818102/photo/mediterranean-pizza.webp?a=1&b=1&s=612x612&w=0&k=20&c=RrdJT3acAO8Hzzs2qCcUHuokSrkc6MHmeN3vryb3IUE=" alt="pizza">
+    <img class="f-img" src="https://media.istockphoto.com/id/945057664/photo/double-cheese-burger.webp?a=1&b=1&s=612x612&w=0&k=20&c=HwDxle2zDwUrLMR-MhDAw7tiAvd8rZ4B4kTSJ-LvKL8=" alt="Burger">
+    <img class="f-img" src="https://media.istockphoto.com/id/182816124/photo/fried-chicken-isolated-collection-assortment.webp?a=1&b=1&s=612x612&w=0&k=20&c=QRdjWjH-oP_0-m57OY2m0f8tkM1jKXMdLcP6KGV6DtM=" alt="chicken">
+    <img class="f-img" src="https://plus.unsplash.com/premium_photo-1683657860186-6afce5df3c0a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzd8fGZyaWVkJTIwY2hpY2tlbnxlbnwwfHwwfHx8MA%3D%3D" alt="fried chicken">
+    <img class="f-img" src="https://media.istockphoto.com/id/980152182/photo/indian-vegetable-pulav-or-biryani-made-using-basmati-rice-served-in-terracotta-bowl-selective.webp?a=1&s=612x612&w=0&k=20&c=LAKNVl0io1C7vdkIpFruAw85Vxqjja5T3mcvoubKlQ0=" alt="biryani">
+    
+    <!-- duplicate images for seamless infinite scroll -->
+    <img class="f-img" src="https://media.istockphoto.com/id/503818102/photo/mediterranean-pizza.webp?a=1&b=1&s=612x612&w=0&k=20&c=RrdJT3acAO8Hzzs2qCcUHuokSrkc6MHmeN3vryb3IUE=" alt="pizza">
+    <img class="f-img" src="https://media.istockphoto.com/id/945057664/photo/double-cheese-burger.webp?a=1&b=1&s=612x612&w=0&k=20&c=HwDxle2zDwUrLMR-MhDAw7tiAvd8rZ4B4kTSJ-LvKL8=" alt="Burger">
+    <img class="f-img" src="https://media.istockphoto.com/id/182816124/photo/fried-chicken-isolated-collection-assortment.webp?a=1&b=1&s=612x612&w=0&k=20&c=QRdjWjH-oP_0-m57OY2m0f8tkM1jKXMdLcP6KGV6DtM=" alt="chicken">
+    <img class="f-img" src="https://plus.unsplash.com/premium_photo-1683657860186-6afce5df3c0a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzd8fGZyaWVkJTIwY2hpY2tlbnxlbnwwfHwwfHx8MA%3D%3D" alt="fried chicken">
+    <img class="f-img" src="https://media.istockphoto.com/id/980152182/photo/indian-vegetable-pulav-or-biryani-made-using-basmati-rice-served-in-terracotta-bowl-selective.webp?a=1&s=612x612&w=0&k=20&c=LAKNVl0io1C7vdkIpFruAw85Vxqjja5T3mcvoubKlQ0=" alt="biryani">
+  </div>
+</div>
+
+
+
+  <h1>Food Menu</h1>
+  <div id="menu">
+
+   
+    <div class="item 1">
+  <img src="https://media.istockphoto.com/id/503818102/photo/mediterranean-pizza.webp?a=1&b=1&s=612x612&w=0&k=20&c=RrdJT3acAO8Hzzs2qCcUHuokSrkc6MHmeN3vryb3IUE=" alt="Pizza" class="food-img" />
+  <h2>Pizza 🍕 - ₹250</h2>
+  <button onclick="addToCart('Pizza ', 250)">Add to Cart</button>
+</div>
+  
+    <div class="item 2">
+  <img src="https://media.istockphoto.com/id/945057664/photo/double-cheese-burger.webp?a=1&b=1&s=612x612&w=0&k=20&c=HwDxle2zDwUrLMR-MhDAw7tiAvd8rZ4B4kTSJ-LvKL8=" alt="Burger" class="food-img" />
+  <h2>Burger 🍔- ₹150</h2>
+  <button onclick="addToCart('Burger ', 150)">Add to Cart</button>
+</div>
+
+ <div class="item 2">
+  <img src="https://media.istockphoto.com/id/182816124/photo/fried-chicken-isolated-collection-assortment.webp?a=1&b=1&s=612x612&w=0&k=20&c=QRdjWjH-oP_0-m57OY2m0f8tkM1jKXMdLcP6KGV6DtM=" alt="Burger" class="food-img" />
+  <h2>Fried Chicken 🍗- ₹150</h2>
+  <button onclick="addToCart('Burger ', 150)">Add to Cart</button><br><br>
+  <button class="show-btn">Show More ˅</button>
+
+</div>
+
+  </div>
+
+  <h2>🛒 Cart</h2>
+  <ul id="cart"></ul>
+  <p>Total: ₹<span id="total">0</span></p>
+  <button onclick="checkout()">Checkout</button>
+</center>
+  <script src="script.js"></script>
+</body>
+</html>

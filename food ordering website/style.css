@@ -1,0 +1,38 @@
+body {
+    
+  font-family: Arial, sans-serif;
+  padding: 20px;
+    margin-bottom: 15px;
+  .food-img {
+  width: 10px;
+  height: auto; /* maintains aspect ratio */
+  border-radius: 8px;
+ }
+}
+.item {
+  margin-bottom: 15px;
+  .food-img {
+  width: 150px;
+  height: auto; /* maintains aspect ratio */
+  border-radius: 8px;
+}
+}
+.f-img{
+    width: 150px;
+    height: 100px;
+}
+button {
+  background-color: #28a745;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #218838;
+}
+.scroll-container{
+    align-items: center;
+    text-align: center;
+   
+}
